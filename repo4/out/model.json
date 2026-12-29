@@ -1,0 +1,4628 @@
+{
+ "md": {
+  "old": {
+   "12": {
+    "goal_3.5": [
+     66.58,
+     73.51
+    ],
+    "goal_3.0": [
+     79.79,
+     88.09
+    ],
+    "goal_2.5": [
+     93.0,
+     102.68
+    ]
+   },
+   "17": {
+    "goal_3.5": [
+     72.45,
+     84.04
+    ],
+    "goal_3.0": [
+     86.83,
+     100.72
+    ],
+    "goal_2.5": [
+     101.2,
+     117.39
+    ]
+   }
+  },
+  "new": {
+   "12": {
+    "goal_3.5": [
+     60.02,
+     60.32
+    ],
+    "goal_3.0": [
+     73.53,
+     74.61
+    ],
+    "goal_2.5": [
+     86.74,
+     89.19
+    ]
+   },
+   "17": {
+    "goal_3.5": [
+     59.66,
+     61.61
+    ],
+    "goal_3.0": [
+     75.99,
+     76.34
+    ],
+    "goal_2.5": [
+     90.36,
+     93.01
+    ]
+   }
+  },
+  "decay": {
+   "12": {
+    "goal_3.5": [
+     29.62,
+     40.38
+    ],
+    "goal_3.0": [
+     42.83,
+     54.96
+    ],
+    "goal_2.5": [
+     56.04,
+     69.55
+    ]
+   },
+   "17": {
+    "goal_3.5": [
+     15.43,
+     29.38
+    ],
+    "goal_3.0": [
+     29.81,
+     46.05
+    ],
+    "goal_2.5": [
+     44.18,
+     62.73
+    ]
+   }
+  },
+  "decay_share": {
+   "0": [
+    6.02,
+    6.02
+   ],
+   "12": [
+    4.81,
+    5.29
+   ],
+   "17": [
+    4.31,
+    4.99
+   ],
+   "25": [
+    3.5,
+    4.5
+   ]
+  }
+ },
+ "pensions": {
+  "avg_now": 245.2,
+  "direct_point": 76.8,
+  "one_price": 55.4,
+  "price_ceiling": 77,
+  "price_policy": "одна цена сметы — formula_cost из микросимуляции когорт (пол + кредиты за уход + плотность стажа) = 55,4; 77 (ratio-scaling 128×(40/25−1) при равном 40% всем) — верхняя чувствительность (price_ceiling), не цена сметы; смета IV уменьшается на (stress − one_price) = 66,6–84,6",
+  "target_pension": 392.0,
+  "density_credit_full": 195.2,
+  "avg_care": 16.8,
+  "care_share": 0.35,
+  "care_years": 1.2,
+  "rows": [
+   {
+    "years": 15,
+    "share": 0.2,
+    "pension": 294.4
+   },
+   {
+    "years": 20,
+    "share": 0.2,
+    "pension": 326.9
+   },
+   {
+    "years": 25,
+    "share": 0.25,
+    "pension": 359.5
+   },
+   {
+    "years": 30,
+    "share": 0.25,
+    "pension": 392.0
+   },
+   {
+    "years": 35,
+    "share": 0.1,
+    "pension": 392.0
+   }
+  ],
+  "formula_cost": 55.4,
+  "stress": [
+   122,
+   140
+  ],
+  "smeta_iv_delta": [
+   -66.6,
+   -84.6
+  ],
+  "ceiling_delta": [
+   -45.0,
+   -63.0
+  ]
+ },
+ "base_c": {
+  "old": {
+   "sources_III": [
+    68.87,
+    88.86
+   ],
+   "sources_IV": [
+    78.1,
+    105.43
+   ],
+   "gaps_III": [
+    25.8,
+    24.7
+   ],
+   "gaps_IV": [
+    36.5,
+    45.3
+   ],
+   "cross_III": 4.7,
+   "cross_IV": 18.0
+  },
+  "new": {
+   "sources_III": [
+    65.12,
+    80.77
+   ],
+   "sources_IV": [
+    71.59,
+    90.8
+   ],
+   "gaps_III": [
+    22.0,
+    16.6
+   ],
+   "gaps_IV": [
+    30.0,
+    30.7
+   ],
+   "cross_III": 0.9,
+   "cross_IV": 11.5
+  },
+  "decay": {
+   "sources_III": [
+    46.7,
+    68.98
+   ],
+   "sources_IV": [
+    43.88,
+    72.63
+   ],
+   "gaps_III": [
+    3.6,
+    4.8
+   ],
+   "gaps_IV": [
+    2.3,
+    12.5
+   ],
+   "cross_III": -17.5,
+   "cross_IV": -16.2
+  }
+ },
+ "cascade": {
+  "old": {
+   "T1_III": [
+    93.82,
+    188.42
+   ],
+   "T1_IV": [
+    193.55,
+    279.21
+   ],
+   "bridge_III": [
+    76.77,
+    149.42
+   ],
+   "belt_rev": [
+    55.77,
+    106.42
+   ],
+   "tranche": [
+    172.0,
+    274.55
+   ],
+   "service": [
+    18.16,
+    30.57
+   ],
+   "smeta_IV": [
+    194.61,
+    277.18
+   ],
+   "gap_IV": [
+    121.26,
+    112.38
+   ],
+   "gap_IV_abs_range": [
+    112.38,
+    121.26
+   ],
+   "debt_y25": [
+    1301.56,
+    1293.68
+   ],
+   "debt_y25_range": [
+    1293.68,
+    1301.56
+   ],
+   "anchor_upside": [
+    31.31,
+    39.54
+   ],
+   "peak_y15": [
+    16.44,
+    20.56
+   ],
+   "break_pp": [
+    6.3,
+    14.5
+   ],
+   "peak_break_pp": [
+    -8.6,
+    -4.4
+   ],
+   "pension_delta": [
+    0.0,
+    0.0
+   ]
+  },
+  "new": {
+   "T1_III": [
+    100.38,
+    201.91
+   ],
+   "T1_IV": [
+    206.34,
+    303.59
+   ],
+   "bridge_III": [
+    83.33,
+    162.91
+   ],
+   "belt_rev": [
+    62.33,
+    119.91
+   ],
+   "tranche": [
+    217.88,
+    368.94
+   ],
+   "service": [
+    23.0,
+    41.07
+   ],
+   "smeta_IV": [
+    132.85,
+    203.09
+   ],
+   "gap_IV": [
+    59.5,
+    38.29
+   ],
+   "gap_IV_abs_range": [
+    38.29,
+    59.5
+   ],
+   "debt_y25": [
+    655.29,
+    482.6
+   ],
+   "debt_y25_range": [
+    482.6,
+    655.29
+   ],
+   "anchor_upside": [
+    11.68,
+    19.91
+   ],
+   "peak_y15": [
+    18.1,
+    23.55
+   ],
+   "break_pp": [
+    -13.3,
+    -5.1
+   ],
+   "peak_break_pp": [
+    -6.9,
+    -1.4
+   ],
+   "pension_delta": [
+    -66.6,
+    -84.6
+   ]
+  },
+  "decay": {
+   "T1_III": [
+    130.78,
+    221.55
+   ],
+   "T1_IV": [
+    250.57,
+    333.87
+   ],
+   "bridge_III": [
+    113.73,
+    182.55
+   ],
+   "belt_rev": [
+    92.73,
+    139.55
+   ],
+   "tranche": [
+    430.72,
+    506.48
+   ],
+   "service": [
+    45.48,
+    56.39
+   ],
+   "smeta_IV": [
+    155.32,
+    218.41
+   ],
+   "gap_IV": [
+    81.97,
+    53.61
+   ],
+   "gap_IV_abs_range": [
+    53.61,
+    81.97
+   ],
+   "debt_y25": [
+    890.46,
+    650.22
+   ],
+   "debt_y25_range": [
+    650.22,
+    890.46
+   ],
+   "anchor_upside": [
+    15.74,
+    27.05
+   ],
+   "peak_y15": [
+    25.75,
+    27.9
+   ],
+   "break_pp": [
+    -9.3,
+    2.0
+   ],
+   "peak_break_pp": [
+    0.8,
+    2.9
+   ],
+   "pension_delta": [
+    -66.6,
+    -84.6
+   ]
+  }
+ },
+ "branch_124b": {
+  "rows": [
+   {
+    "year": 1,
+    "phase": "I",
+    "defense_extra": [
+     43.38,
+     43.19
+    ],
+    "rent_loss": [
+     0.0,
+     0.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     53.38,
+     58.19
+    ],
+    "debt": [
+     429.3,
+     471.8
+    ],
+    "ratio": [
+     19.4,
+     21.4
+    ]
+   },
+   {
+    "year": 2,
+    "phase": "I",
+    "defense_extra": [
+     43.99,
+     44.14
+    ],
+    "rent_loss": [
+     0.0,
+     0.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     53.99,
+     59.14
+    ],
+    "debt": [
+     502.4,
+     566.1
+    ],
+    "ratio": [
+     22.4,
+     25.1
+    ]
+   },
+   {
+    "year": 3,
+    "phase": "I",
+    "defense_extra": [
+     44.61,
+     45.12
+    ],
+    "rent_loss": [
+     0.0,
+     0.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     54.61,
+     60.12
+    ],
+    "debt": [
+     579.2,
+     668.4
+    ],
+    "ratio": [
+     25.5,
+     29.0
+    ]
+   },
+   {
+    "year": 4,
+    "phase": "II",
+    "defense_extra": [
+     45.23,
+     46.12
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     64.83,
+     76.12
+    ],
+    "debt": [
+     669.7,
+     794.2
+    ],
+    "ratio": [
+     29.0,
+     33.8
+    ]
+   },
+   {
+    "year": 5,
+    "phase": "II",
+    "defense_extra": [
+     45.87,
+     47.14
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     65.47,
+     77.14
+    ],
+    "debt": [
+     764.9,
+     930.5
+    ],
+    "ratio": [
+     32.7,
+     38.7
+    ]
+   },
+   {
+    "year": 6,
+    "phase": "II",
+    "defense_extra": [
+     46.51,
+     48.18
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     66.11,
+     78.18
+    ],
+    "debt": [
+     864.9,
+     1077.9
+    ],
+    "ratio": [
+     36.4,
+     43.9
+    ]
+   },
+   {
+    "year": 7,
+    "phase": "II",
+    "defense_extra": [
+     47.16,
+     49.24
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     66.76,
+     79.24
+    ],
+    "debt": [
+     970.0,
+     1237.4
+    ],
+    "ratio": [
+     40.3,
+     49.2
+    ]
+   },
+   {
+    "year": 8,
+    "phase": "II",
+    "defense_extra": [
+     47.82,
+     50.33
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     0.0,
+     0.0
+    ],
+    "primary": [
+     67.42,
+     80.33
+    ],
+    "debt": [
+     1080.4,
+     1409.8
+    ],
+    "ratio": [
+     44.3,
+     54.9
+    ]
+   },
+   {
+    "year": 9,
+    "phase": "III",
+    "defense_extra": [
+     48.5,
+     51.45
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     76.2,
+     85.65
+    ],
+    "debt": [
+     1204.5,
+     1600.4
+    ],
+    "ratio": [
+     48.7,
+     61.0
+    ]
+   },
+   {
+    "year": 10,
+    "phase": "III",
+    "defense_extra": [
+     49.18,
+     52.58
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     76.88,
+     86.78
+    ],
+    "debt": [
+     1334.8,
+     1806.2
+    ],
+    "ratio": [
+     53.2,
+     67.3
+    ]
+   },
+   {
+    "year": 11,
+    "phase": "III",
+    "defense_extra": [
+     49.87,
+     53.75
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     77.57,
+     87.95
+    ],
+    "debt": [
+     1471.6,
+     2028.6
+    ],
+    "ratio": [
+     57.8,
+     74.0
+    ]
+   },
+   {
+    "year": 12,
+    "phase": "III",
+    "defense_extra": [
+     50.57,
+     54.94
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     78.27,
+     89.14
+    ],
+    "debt": [
+     1615.1,
+     2268.7
+    ],
+    "ratio": [
+     62.6,
+     80.9
+    ]
+   },
+   {
+    "year": 13,
+    "phase": "III",
+    "defense_extra": [
+     51.27,
+     56.15
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     78.97,
+     90.35
+    ],
+    "debt": [
+     1765.6,
+     2527.9
+    ],
+    "ratio": [
+     67.5,
+     88.2
+    ]
+   },
+   {
+    "year": 14,
+    "phase": "III",
+    "defense_extra": [
+     51.99,
+     57.39
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     79.69,
+     91.59
+    ],
+    "debt": [
+     1923.6,
+     2807.7
+    ],
+    "ratio": [
+     72.5,
+     95.9
+    ]
+   },
+   {
+    "year": 15,
+    "phase": "III",
+    "defense_extra": [
+     52.72,
+     58.66
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     80.42,
+     92.86
+    ],
+    "debt": [
+     2089.3,
+     3109.5
+    ],
+    "ratio": [
+     77.7,
+     103.9
+    ]
+   },
+   {
+    "year": 16,
+    "phase": "IV",
+    "defense_extra": [
+     53.46,
+     59.96
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     74.06,
+     84.46
+    ],
+    "debt": [
+     2256.0,
+     3425.4
+    ],
+    "ratio": [
+     82.7,
+     112.0
+    ]
+   },
+   {
+    "year": 17,
+    "phase": "IV",
+    "defense_extra": [
+     54.21,
+     61.28
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     74.81,
+     85.78
+    ],
+    "debt": [
+     2430.8,
+     3766.1
+    ],
+    "ratio": [
+     87.9,
+     120.5
+    ]
+   },
+   {
+    "year": 18,
+    "phase": "IV",
+    "defense_extra": [
+     54.97,
+     62.63
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     75.57,
+     87.13
+    ],
+    "debt": [
+     2614.1,
+     4133.5
+    ],
+    "ratio": [
+     93.2,
+     129.4
+    ]
+   },
+   {
+    "year": 19,
+    "phase": "IV",
+    "defense_extra": [
+     55.74,
+     64.01
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     76.34,
+     88.51
+    ],
+    "debt": [
+     2806.3,
+     4529.7
+    ],
+    "ratio": [
+     98.7,
+     138.7
+    ]
+   },
+   {
+    "year": 20,
+    "phase": "IV",
+    "defense_extra": [
+     56.52,
+     65.43
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     77.12,
+     89.93
+    ],
+    "debt": [
+     3007.8,
+     4956.7
+    ],
+    "ratio": [
+     104.3,
+     148.5
+    ]
+   },
+   {
+    "year": 21,
+    "phase": "IV",
+    "defense_extra": [
+     57.31,
+     66.87
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     77.91,
+     91.37
+    ],
+    "debt": [
+     3219.1,
+     5417.0
+    ],
+    "ratio": [
+     110.1,
+     158.8
+    ]
+   },
+   {
+    "year": 22,
+    "phase": "IV",
+    "defense_extra": [
+     58.11,
+     68.35
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     78.71,
+     92.85
+    ],
+    "debt": [
+     3440.5,
+     5913.0
+    ],
+    "ratio": [
+     116.0,
+     169.6
+    ]
+   },
+   {
+    "year": 23,
+    "phase": "IV",
+    "defense_extra": [
+     58.92,
+     69.85
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     79.52,
+     94.35
+    ],
+    "debt": [
+     3672.5,
+     6447.5
+    ],
+    "ratio": [
+     122.2,
+     180.9
+    ]
+   },
+   {
+    "year": 24,
+    "phase": "IV",
+    "defense_extra": [
+     59.75,
+     71.4
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     80.35,
+     95.9
+    ],
+    "debt": [
+     3915.7,
+     7023.2
+    ],
+    "ratio": [
+     128.5,
+     192.8
+    ]
+   },
+   {
+    "year": 25,
+    "phase": "IV",
+    "defense_extra": [
+     60.58,
+     72.97
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "amortization": [
+     21.2,
+     22.6
+    ],
+    "primary": [
+     81.18,
+     97.47
+    ],
+    "debt": [
+     4170.5,
+     7643.4
+    ],
+    "ratio": [
+     134.9,
+     205.3
+    ]
+   }
+  ],
+  "a_path": {
+   "1": [
+    20.9,
+    25.2
+   ],
+   "2": [
+    20.6,
+    24.6
+   ],
+   "3": [
+    20.2,
+    24.0
+   ],
+   "4": [
+    19.9,
+    23.4
+   ],
+   "5": [
+    19.6,
+    22.9
+   ],
+   "6": [
+    19.3,
+    22.3
+   ],
+   "7": [
+    18.9,
+    21.7
+   ],
+   "8": [
+    18.6,
+    21.1
+   ],
+   "9": [
+    18.3,
+    20.5
+   ],
+   "10": [
+    17.9,
+    19.9
+   ],
+   "11": [
+    17.6,
+    19.3
+   ],
+   "12": [
+    17.3,
+    18.8
+   ],
+   "13": [
+    17.0,
+    18.2
+   ],
+   "14": [
+    16.6,
+    17.6
+   ],
+   "15": [
+    16.3,
+    17.0
+   ],
+   "16": [
+    15.8,
+    16.6
+   ],
+   "17": [
+    15.4,
+    16.2
+   ],
+   "18": [
+    14.9,
+    15.9
+   ],
+   "19": [
+    14.5,
+    15.5
+   ],
+   "20": [
+    14.0,
+    15.1
+   ],
+   "21": [
+    13.5,
+    14.7
+   ],
+   "22": [
+    13.1,
+    14.3
+   ],
+   "23": [
+    12.6,
+    14.0
+   ],
+   "24": [
+    12.2,
+    13.6
+   ],
+   "25": [
+    11.7,
+    13.2
+   ]
+  },
+  "pick": {
+   "1": {
+    "debt": [
+     429.3,
+     471.8
+    ],
+    "ratio": [
+     19.4,
+     21.4
+    ],
+    "breach": [
+     -5.6,
+     -3.6
+    ]
+   },
+   "4": {
+    "debt": [
+     669.7,
+     794.2
+    ],
+    "ratio": [
+     29.0,
+     33.8
+    ],
+    "breach": [
+     4.0,
+     8.8
+    ]
+   },
+   "8": {
+    "debt": [
+     1080.4,
+     1409.8
+    ],
+    "ratio": [
+     44.3,
+     54.9
+    ],
+    "breach": [
+     19.3,
+     29.9
+    ]
+   },
+   "12": {
+    "debt": [
+     1615.1,
+     2268.7
+    ],
+    "ratio": [
+     62.6,
+     80.9
+    ],
+    "breach": [
+     37.6,
+     55.9
+    ]
+   },
+   "15": {
+    "debt": [
+     2089.3,
+     3109.5
+    ],
+    "ratio": [
+     77.7,
+     103.9
+    ],
+    "breach": [
+     52.7,
+     78.9
+    ]
+   },
+   "20": {
+    "debt": [
+     3007.8,
+     4956.7
+    ],
+    "ratio": [
+     104.3,
+     148.5
+    ],
+    "breach": [
+     79.3,
+     123.5
+    ]
+   },
+   "25": {
+    "debt": [
+     4170.5,
+     7643.4
+    ],
+    "ratio": [
+     134.9,
+     205.3
+    ],
+    "breach": [
+     109.9,
+     180.3
+    ]
+   }
+  },
+  "deficit": {
+   "III": [
+    80.4,
+    92.9
+   ],
+   "IV": [
+    81.2,
+    97.5
+   ],
+   "II": [
+    67.4,
+    80.3
+   ],
+   "I": [
+    54.6,
+    60.1
+   ],
+   "III_a": [
+    22.1,
+    28.2
+   ],
+   "IV_a": [
+    15.0,
+    18.5
+   ]
+  },
+  "breach_y1": [
+   -5.6,
+   -3.6
+  ],
+  "breach_y8": [
+   19.3,
+   29.9
+  ],
+  "breach_y15": [
+   52.7,
+   78.9
+  ],
+  "breach_y25": [
+   109.9,
+   180.3
+  ],
+  "peak": {
+   "year": 25,
+   "ratio": [
+    134.9,
+    205.3
+   ],
+   "breach": [
+    109.9,
+    180.3
+   ]
+  },
+  "rates": {
+   "r_dom_real_pct": [
+    2.88,
+    3.85
+   ],
+   "r_ext_real_pct": [
+    7.95,
+    13.08
+   ],
+   "r_eff_pct": [
+    4.43,
+    7.44
+   ],
+   "fx_share": [
+    0.3056,
+    0.3896
+   ],
+   "inflation": 0.04,
+   "nominal_pct": [
+    7.0,
+    8.0
+   ],
+   "spread": [
+    0.02,
+    0.04
+   ],
+   "devaluation": [
+    0.03,
+    0.05
+   ]
+  },
+  "rent": {
+   "baseline": [
+    14.0,
+    20.0
+   ],
+   "war": [
+    8.4,
+    14.0
+   ],
+   "loss": [
+    5.6,
+    6.0
+   ],
+   "mult": [
+    0.6,
+    0.7
+   ]
+  },
+  "consolidated": {
+   "III": {
+    "need": [
+     43.1,
+     64.2
+    ],
+    "sources": [
+     21,
+     36
+    ],
+    "defense_extra": [
+     50.57,
+     54.94
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "deficit": [
+     80.4,
+     92.9
+    ]
+   },
+   "IV": {
+    "need": [
+     41.6,
+     60.1
+    ],
+    "sources": [
+     21.8,
+     41
+    ],
+    "defense_extra": [
+     56.52,
+     65.43
+    ],
+    "rent_loss": [
+     5.6,
+     6.0
+    ],
+    "deficit": [
+     81.2,
+     97.5
+    ]
+   }
+  },
+  "method": {
+   "type": "полная пересборка (годовая рекурсия долга), 4.0-пр-ред.9",
+   "formula": "D_t = D_{t-1}·(1 + r_eff) + primary_t; primary_t = base_deficit(фаза) + 0,0196·GDP_t + потеря ренты",
+   "defense_extra_pp": 1.96,
+   "amortization": [
+    21.2,
+    22.6
+   ],
+   "amortization_start_year": 9,
+   "hurdle_pct": 25,
+   "note": "полная пересборка: D_t = D_{t-1}·(1+r_eff) + primary_t; primary_t = base_deficit(фаза) + 0,0196·GDP_t + потеря ренты (0,4R·(1−mult)) − 0; амортизация 21,2–22,6 уже в потребности базы; r_eff = (1−fx)·r_dom + fx·r_ext; r_dom = (1+r_nom)/(1+π)−1; r_ext = (1+r_nom+spread)·(1+deval)/(1+π)−1; fx = external/inherited; корреляция курс/ставка: высокий угол — ставка 8%, девальвация 5%, спред 4%; низкий — 7%, 3%, 2%"
+  },
+  "mvp": {
+   "survive": [
+    "пол НИОКР 5,2–9,1",
+    "пенсии действующего бюджета 128",
+    "ветеранская программа",
+    "декомпрессия",
+    "трибунал",
+    "дивиденд здоровья 3–5",
+    "детские счета 0,36–0,6"
+   ],
+   "cancel": [
+    "кэш-дивиденд: 0 до года 25 и за горизонтом (пробой года 8 29.9 п.п.)",
+    "расширенная фаза IV: пенсии 40%+, наука 3%, LTC, вычисления (дефицит IV 81.2–97.5 млрд/год)",
+    "новые источники сверх базы (дефицит III 80.4–92.9 млрд/год)",
+    "консолидация обороны 66,6–117,4 (оборона 7,98% ВВП закреплена)",
+    "мирный дивиденд 47,9–52,8 (pariah-рефинансирование)"
+   ],
+   "basis": {
+    "deficit_III": [
+     80.4,
+     92.9
+    ],
+    "deficit_IV": [
+     81.2,
+     97.5
+    ],
+    "breach_y8": [
+     19.3,
+     29.9
+    ],
+    "breach_y25": [
+     109.9,
+     180.3
+    ],
+    "peak": {
+     "year": 25,
+     "ratio": [
+      134.9,
+      205.3
+     ],
+     "breach": [
+      109.9,
+      180.3
+     ]
+    }
+   },
+   "slack_year8_pct": [
+    44.3,
+    54.9
+   ]
+  }
+ },
+ "lvt": {
+  "rows": [
+   {
+    "decile": 1,
+    "income_share_permille": 20,
+    "rent_share_permille": 194,
+    "consumption_share_permille": 160,
+    "income_share": 0.02,
+    "rent_share": 0.194,
+    "consumption_share": 0.16,
+    "direct_m": 0.0,
+    "shift_m": 7.0,
+    "total_m": 7.0,
+    "income_d": 611111111.1,
+    "burden_pct_income": 1.2,
+    "burden_pct_income_100": 1.5
+   },
+   {
+    "decile": 2,
+    "income_share_permille": 35,
+    "rent_share_permille": 167,
+    "consumption_share_permille": 150,
+    "income_share": 0.035,
+    "rent_share": 0.167,
+    "consumption_share": 0.15,
+    "direct_m": 0.0,
+    "shift_m": 6.2,
+    "total_m": 6.2,
+    "income_d": 1069444444.4,
+    "burden_pct_income": 0.6,
+    "burden_pct_income_100": 0.8
+   },
+   {
+    "decile": 3,
+    "income_share_permille": 45,
+    "rent_share_permille": 139,
+    "consumption_share_permille": 140,
+    "income_share": 0.045,
+    "rent_share": 0.139,
+    "consumption_share": 0.14,
+    "direct_m": 0.0,
+    "shift_m": 5.4,
+    "total_m": 5.4,
+    "income_d": 1375000000.0,
+    "burden_pct_income": 0.4,
+    "burden_pct_income_100": 0.5
+   },
+   {
+    "decile": 4,
+    "income_share_permille": 60,
+    "rent_share_permille": 111,
+    "consumption_share_permille": 130,
+    "income_share": 0.06,
+    "rent_share": 0.111,
+    "consumption_share": 0.13,
+    "direct_m": 0.0,
+    "shift_m": 4.6,
+    "total_m": 4.6,
+    "income_d": 1833333333.3,
+    "burden_pct_income": 0.3,
+    "burden_pct_income_100": 0.3
+   },
+   {
+    "decile": 5,
+    "income_share_permille": 75,
+    "rent_share_permille": 95,
+    "consumption_share_permille": 120,
+    "income_share": 0.075,
+    "rent_share": 0.095,
+    "consumption_share": 0.12,
+    "direct_m": 0.0,
+    "shift_m": 4.1,
+    "total_m": 4.1,
+    "income_d": 2291666666.7,
+    "burden_pct_income": 0.2,
+    "burden_pct_income_100": 0.2
+   },
+   {
+    "decile": 6,
+    "income_share_permille": 90,
+    "rent_share_permille": 83,
+    "consumption_share_permille": 110,
+    "income_share": 0.09,
+    "rent_share": 0.083,
+    "consumption_share": 0.11,
+    "direct_m": 0.0,
+    "shift_m": 3.7,
+    "total_m": 3.7,
+    "income_d": 2750000000.0,
+    "burden_pct_income": 0.1,
+    "burden_pct_income_100": 0.2
+   },
+   {
+    "decile": 7,
+    "income_share_permille": 110,
+    "rent_share_permille": 72,
+    "consumption_share_permille": 90,
+    "income_share": 0.11,
+    "rent_share": 0.072,
+    "consumption_share": 0.09,
+    "direct_m": 0.0,
+    "shift_m": 3.1,
+    "total_m": 3.1,
+    "income_d": 3361111111.1,
+    "burden_pct_income": 0.1,
+    "burden_pct_income_100": 0.1
+   },
+   {
+    "decile": 8,
+    "income_share_permille": 130,
+    "rent_share_permille": 61,
+    "consumption_share_permille": 60,
+    "income_share": 0.13,
+    "rent_share": 0.061,
+    "consumption_share": 0.06,
+    "direct_m": 0.0,
+    "shift_m": 2.4,
+    "total_m": 2.4,
+    "income_d": 3972222222.2,
+    "burden_pct_income": 0.1,
+    "burden_pct_income_100": 0.1
+   },
+   {
+    "decile": 9,
+    "income_share_permille": 170,
+    "rent_share_permille": 45,
+    "consumption_share_permille": 30,
+    "income_share": 0.17,
+    "rent_share": 0.045,
+    "consumption_share": 0.03,
+    "direct_m": 1.5,
+    "shift_m": 1.5,
+    "total_m": 3.0,
+    "income_d": 5194444444.4,
+    "burden_pct_income": 0.1,
+    "burden_pct_income_100": 0.1
+   },
+   {
+    "decile": 10,
+    "income_share_permille": 265,
+    "rent_share_permille": 33,
+    "consumption_share_permille": 10,
+    "income_share": 0.265,
+    "rent_share": 0.033,
+    "consumption_share": 0.01,
+    "direct_m": 1.5,
+    "shift_m": 0.9,
+    "total_m": 2.4,
+    "income_d": 8097222222.2,
+    "burden_pct_income": 0.0,
+    "burden_pct_income_100": 0.0
+   }
+  ],
+  "avg_income": 76388.9,
+  "pass_through": [
+   0.5,
+   1.0
+  ],
+  "direct_hh": [
+   2,
+   4
+  ],
+  "legal": [
+   51,
+   53
+  ],
+  "shift_total": 39.0,
+  "shift_range": [
+   25.5,
+   53.0
+  ],
+  "shift_total_100": 52.0,
+  "sums_permille": {
+   "income": 1000,
+   "rent": 1000,
+   "consumption": 1000
+  },
+  "load_decile1_75": 1.2,
+  "load_decile1_100": 1.5,
+  "load_max_100": 1.5,
+  "renter_protection": "необходима: перенос 25,5–53 млн/год ложится на арендаторов и потребителей; без защиты арендаторов нижние децили получают рост платежа"
+ },
+ "gates": {
+  "anchor2": {
+   "nom_d2_y8": [
+    19.01,
+    23.88
+   ],
+   "real_d2_y8": [
+    20.57,
+    25.46
+   ],
+   "nom_d2_y15": [
+    9.87,
+    12.26
+   ],
+   "real_d2_y15": [
+    11.32,
+    13.63
+   ],
+   "nom_d2_y25": [
+    1.61,
+    2.49
+   ],
+   "real_d2_y25": [
+    1.61,
+    2.49
+   ],
+   "peak_nom_d2": [
+    25.37,
+    28.28
+   ],
+   "peak_real_d2": [
+    26.82,
+    29.65
+   ],
+   "nom_d4_y8": [
+    16.27,
+    20.45
+   ],
+   "real_d4_y8": [
+    19.63,
+    23.83
+   ],
+   "nom_d4_y15": [
+    7.37,
+    9.16
+   ],
+   "real_d4_y15": [
+    10.26,
+    11.88
+   ],
+   "nom_d4_y25": [
+    0.99,
+    1.54
+   ],
+   "real_d4_y25": [
+    0.99,
+    1.54
+   ],
+   "peak_nom_d4": [
+    22.87,
+    25.19
+   ],
+   "peak_real_d4": [
+    25.76,
+    27.9
+   ],
+   "mixed_326": [
+    20.6,
+    25.5
+   ],
+   "alternate_326": [
+    16.3,
+    20.4
+   ],
+   "note": "S1 (номинал/номинал) = (T_nom+H_nom)/(GDP_real*(1+d)^t); S2 (реал/реал) = (T_nom/(1+d)^t + H_real)/GDP_real; H_real 346–370 — наследуемая база в постоянных ценах 2025, не пересчитывается при смене d; H_nom 360–385 — номинальная база; поэтому S1 и S2 расходятся на 1–4 п.п. и публикуются обе. Смешанный конверт 3.26 (переходный 2%, наследуемый 4%) — недействителен."
+  },
+  "stress": {
+   "fx_y8": [
+    28.04,
+    34.04
+   ],
+   "fx_anchor": [
+    1.42,
+    2.19
+   ],
+   "fx_peak": [
+    36.79,
+    39.86
+   ],
+   "rate_service": [
+    5.69,
+    10.44
+   ],
+   "rate_pv": [
+    46.18,
+    84.7
+   ],
+   "rate_pp": [
+    1.4,
+    2.05
+   ],
+   "infl_effect": -0.03,
+   "infl_years": 3,
+   "ladder": [
+    {
+     "year": 6,
+     "share": 0.2,
+     "amount": [
+      37.96,
+      69.62
+     ],
+     "vs_bullet_pct": [
+      20.0,
+      20.0
+     ]
+    },
+    {
+     "year": 7,
+     "share": 0.2,
+     "amount": [
+      37.96,
+      69.62
+     ],
+     "vs_bullet_pct": [
+      20.0,
+      20.0
+     ]
+    },
+    {
+     "year": 8,
+     "share": 0.2,
+     "amount": [
+      37.96,
+      69.62
+     ],
+     "vs_bullet_pct": [
+      20.0,
+      20.0
+     ]
+    },
+    {
+     "year": 9,
+     "share": 0.2,
+     "amount": [
+      37.96,
+      69.62
+     ],
+     "vs_bullet_pct": [
+      20.0,
+      20.0
+     ]
+    },
+    {
+     "year": 10,
+     "share": 0.2,
+     "amount": [
+      37.96,
+      69.62
+     ],
+     "vs_bullet_pct": [
+      20.0,
+      20.0
+     ]
+    }
+   ],
+   "ladder_max": [
+    37.96,
+    69.62
+   ],
+   "ladder_cost": [
+    22.78,
+    41.77
+   ],
+   "ladder_pp": [
+    0.07,
+    0.1
+   ],
+   "ladder_penalty_pp": 0.5,
+   "investor_base": {
+    "internal": [
+     230.0,
+     250.0
+    ],
+    "external": [
+     110.0,
+     150.0
+    ]
+   },
+   "sanctions": {
+    "years": [
+     3,
+     6,
+     99
+    ],
+    "rates": [
+     6.0,
+     7.5,
+     9.0
+    ]
+   }
+  },
+  "mc": {
+   "runs": 10000,
+   "seed": 20261223,
+   "drivers": [
+    "growth",
+    "rent",
+    "fx",
+    "rate",
+    "pensions",
+    "defense"
+   ],
+   "fan": {
+    "y8": {
+     "p10": 15.0,
+     "p50": 21.7,
+     "p90": 28.6
+    },
+    "y15": {
+     "p10": 7.4,
+     "p50": 11.1,
+     "p90": 14.9
+    },
+    "y25": {
+     "p10": -0.8,
+     "p50": 1.3,
+     "p90": 3.3
+    }
+   },
+   "p_breach": {
+    "y8": 0.27,
+    "y15": 0.0,
+    "y25": 0.0
+   },
+   "peak": {
+    "p10": 13.3,
+    "p50": 14.9,
+    "p90": 16.4,
+    "p_breach": 0.0
+   },
+   "note": "однофакторная корреляция ρ_ij = a_i·a_j (PSD по построению); x_i = a_i·z0 + sqrt(1−a_i²)·z_i; долг_t = base_t + time_scale_t·Σ σ_k·x_k (+ транш года 15); fan-chart P10/P50/P90; P(пробой 25%) по годам; seed фиксирован — прогон детерминирован"
+  },
+  "rent_decay": {
+   "ratio3": 0.7437,
+   "ratio4": 0.6792,
+   "terminal3": [
+    455.9,
+    643.3
+   ],
+   "terminal4": [
+    416.3,
+    587.5
+   ],
+   "gross3": [
+    430.8,
+    603.6
+   ],
+   "net3": [
+    382.5,
+    489.8
+   ],
+   "ladder3": [
+    40.2,
+    47.3
+   ],
+   "t8": [
+    {
+     "year": 1,
+     "rent": [
+      35.0,
+      50.0
+     ]
+    },
+    {
+     "year": 10,
+     "rent": [
+      26.61,
+      38.01
+     ]
+    },
+    {
+     "year": 25,
+     "rent": [
+      16.85,
+      24.07
+     ]
+    }
+   ],
+   "cumulative": [
+    622.0,
+    888.0
+   ],
+   "terminal_flat": [
+    613.0,
+    865.0
+   ],
+   "net_flat": [
+    514.3,
+    658.6
+   ],
+   "sunset_rent": [
+    35.0,
+    50.0
+   ],
+   "sunset_years": 3
+  },
+  "inherited": {
+   "rows": [
+    {
+     "rate": 0.0,
+     "weight": 0.4,
+     "service": [
+      21.2,
+      22.6
+     ],
+     "pv": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "rate": 2.0,
+     "weight": 0.3,
+     "service": [
+      28.4,
+      30.3
+     ],
+     "pv": [
+      87.6,
+      93.7
+     ]
+    },
+    {
+     "rate": 4.0,
+     "weight": 0.2,
+     "service": [
+      35.6,
+      38.0
+     ],
+     "pv": [
+      175.2,
+      187.4
+     ]
+    },
+    {
+     "rate": 5.0,
+     "weight": 0.1,
+     "service": [
+      39.2,
+      41.9
+     ],
+     "pv": [
+      219.0,
+      234.2
+     ]
+    }
+   ],
+   "expected_service": [
+    28.0,
+    29.9
+   ],
+   "base_service": [
+    21.2,
+    22.6
+   ],
+   "extra_per_year": 7.1,
+   "compensation_pv": [
+    56.0,
+    60.8
+   ],
+   "refusal": {
+    "share": [
+     0.3,
+     0.5
+    ],
+    "external": [
+     110.0,
+     150.0
+    ]
+   },
+   "annuity": 12.17
+  },
+  "alm": {
+   "warrants": [
+    1.2,
+    1.99
+   ],
+   "warrants_pv": [
+    12.0,
+    19.9
+   ],
+   "cpi_share": 0.25,
+   "cpi_body": [
+    189.8,
+    348.1
+   ],
+   "cpi_extra_service": [
+    1.4,
+    2.6
+   ],
+   "extension": {
+    "from": 25,
+    "to": 30,
+    "premium_pp": 0.4,
+    "trigger_pct": 22.0
+   },
+   "warrants_strike": 0.03,
+   "base": [
+    300.0,
+    498.0
+   ]
+  },
+  "elasticities": {
+   "weighted": 0.26,
+   "avg_elast": 0.33,
+   "dividend_old": [
+    60.0,
+    135.0
+   ],
+   "dividend_new": [
+    46.8,
+    105.4
+   ],
+   "tfp_pp_per_year": [
+    0.07,
+    0.15
+   ],
+   "tfp_cum_pct": {
+    "5": [
+     0.0,
+     0.0
+    ],
+    "10": [
+     0.37,
+     0.74
+    ],
+    "15": [
+     0.74,
+     1.49
+    ],
+    "25": [
+     1.49,
+     2.98
+    ]
+   },
+   "rd_floor_pct": 3.0,
+   "rd_base_pct": 1.45,
+   "rd_lag": 5,
+   "fed": [
+    36.0,
+    81.0
+   ],
+   "regional": [
+    24.0,
+    54.0
+   ],
+   "claims_pp": [
+    0.5,
+    1.0
+   ]
+  },
+  "contingent": {
+   "gdp": 2570.0,
+   "banks": [
+    10.3,
+    25.7
+   ],
+   "guarantees": [
+    5.1,
+    10.3
+   ],
+   "regional": [
+    7.7,
+    12.8
+   ],
+   "permafrost_net": [
+    73.0,
+    80.0
+   ],
+   "permafrost_loss": [
+    115.0,
+    169.0
+   ],
+   "permafrost_fund": [
+    42.0,
+    89.0
+   ],
+   "reserve": [
+    25.7,
+    51.4
+   ],
+   "reserve_pct": [
+    1.0,
+    2.0
+   ],
+   "total_expected": 23.1
+  },
+  "reparations": {
+   "obligation": [
+    88.2,
+    176.4
+   ],
+   "paid_10y": [
+    79.6,
+    159.3
+   ],
+   "paid_share_pct": [
+    90.2,
+    90.3
+   ],
+   "years_1_8": [
+    62.0,
+    124.0
+   ],
+   "years_9_10": [
+    17.6,
+    35.3
+   ],
+   "deficit": [
+    8.6,
+    17.1
+   ],
+   "in_kind_share": [
+    0.3,
+    0.5
+   ],
+   "in_kind_years_1_8": [
+    18.6,
+    62.0
+   ],
+   "npv_cash": [
+    75.6,
+    151.3
+   ],
+   "npv_kind": [
+    10.0,
+    44.6
+   ],
+   "discount": 0.05,
+   "cash_years_1_8": [
+    43.4,
+    62.0
+   ],
+   "cash_total": [
+    61.0,
+    97.3
+   ],
+   "in_kind_from_year": 1,
+   "schedule": [
+    {
+     "year": 1,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 2,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 3,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 4,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 5,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 6,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 7,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 8,
+     "total": [
+      7.75,
+      15.5
+     ],
+     "in_kind": [
+      2.32,
+      7.75
+     ],
+     "in_kind_cash_value": [
+      1.39,
+      6.2
+     ],
+     "cash": [
+      5.43,
+      7.75
+     ],
+     "budget_total": [
+      6.82,
+      13.95
+     ]
+    },
+    {
+     "year": 9,
+     "total": [
+      8.8,
+      17.65
+     ],
+     "in_kind": [
+      2.64,
+      8.82
+     ],
+     "in_kind_cash_value": [
+      1.58,
+      7.06
+     ],
+     "cash": [
+      6.16,
+      8.83
+     ],
+     "budget_total": [
+      7.74,
+      15.89
+     ]
+    },
+    {
+     "year": 10,
+     "total": [
+      8.8,
+      17.65
+     ],
+     "in_kind": [
+      2.64,
+      8.82
+     ],
+     "in_kind_cash_value": [
+      1.58,
+      7.06
+     ],
+     "cash": [
+      6.16,
+      8.83
+     ],
+     "budget_total": [
+      7.74,
+      15.89
+     ]
+    }
+   ],
+   "in_kind_total": [
+    23.8,
+    79.6
+   ],
+   "in_kind_cash_value_total": [
+    14.3,
+    63.7
+   ],
+   "budget_total_10y": [
+    70.0,
+    143.4
+   ]
+  },
+  "build": "4.0-пр-ред.10"
+ },
+ "fund7": {
+  "build": "4.0-пр-ред.10",
+  "gate": {
+   "blocks": [
+    {
+     "name": "Пенсионная формула до МОТ 40%",
+     "cost": [
+      20,
+      30
+     ],
+     "cap": [
+      666.7,
+      1000.0
+     ],
+     "coverage": [
+      0.46,
+      0.96
+     ]
+    },
+    {
+     "name": "Кэш-дивиденд",
+     "cost": [
+      6,
+      15
+     ],
+     "cap": [
+      200.0,
+      500.0
+     ],
+     "coverage": [
+      0.91,
+      3.22
+     ]
+    },
+    {
+     "name": "Учителя выше медианы",
+     "cost": [
+      12,
+      18
+     ],
+     "cap": [
+      400.0,
+      600.0
+     ],
+     "coverage": [
+      0.76,
+      1.61
+     ]
+    },
+    {
+     "name": "Ясли 0–3",
+     "cost": [
+      3,
+      6
+     ],
+     "cap": [
+      100.0,
+      200.0
+     ],
+     "coverage": [
+      2.28,
+      6.43
+     ]
+    },
+    {
+     "name": "Наука к 3% ВВП",
+     "cost": [
+      45,
+      64
+     ],
+     "cap": [
+      1500.0,
+      2133.3
+     ],
+     "coverage": [
+      0.21,
+      0.43
+     ]
+    },
+    {
+     "name": "ЖКХ-донастройка",
+     "cost": [
+      10,
+      20
+     ],
+     "cap": [
+      333.3,
+      666.7
+     ],
+     "coverage": [
+      0.68,
+      1.93
+     ]
+    },
+    {
+     "name": "Трудовая опция",
+     "cost": [
+      25,
+      70
+     ],
+     "cap": [
+      833.3,
+      2333.3
+     ],
+     "coverage": [
+      0.2,
+      0.77
+     ]
+    }
+   ],
+   "stricter_factor": 27.78,
+   "capital": [
+    455.9,
+    643.3
+   ],
+   "capital_flat": [
+    613.0,
+    865.0
+   ],
+   "total_cap": [
+    4033.3,
+    7433.3
+   ],
+   "total_coverage": [
+    0.06,
+    0.16
+   ],
+   "pension_cap": [
+    666.7,
+    1000.0
+   ],
+   "pension_coverage": [
+    0.46,
+    0.96
+   ],
+   "cash_cap": [
+    286.7,
+    346.7
+   ],
+   "cash_coverage": [
+    1.32,
+    2.24
+   ],
+   "cash_stress_coverage": [
+    0.79,
+    1.35
+   ],
+   "auto_quarters": 4,
+   "auto_stepdown": 0.8,
+   "old_multiple": 1.2,
+   "cap_rate": 0.03,
+   "verified_years": 5,
+   "cap_multiple": 33.3,
+   "old_months": 14.4
+  },
+  "schedule": {
+   "rows": [
+    {
+     "year": 16,
+     "k": [
+      320.0,
+      455.0
+     ],
+     "c_raw": [
+      41.3,
+      55.8
+     ],
+     "c": [
+      41.3,
+      55.8
+     ],
+     "binding": false
+    },
+    {
+     "year": 17,
+     "k": [
+      341.6,
+      477.6
+     ],
+     "c_raw": [
+      45.3,
+      60.0
+     ],
+     "c": [
+      45.3,
+      60.0
+     ],
+     "binding": false
+    },
+    {
+     "year": 18,
+     "k": [
+      363.2,
+      500.2
+     ],
+     "c_raw": [
+      49.3,
+      64.1
+     ],
+     "c": [
+      49.3,
+      64.1
+     ],
+     "binding": false
+    },
+    {
+     "year": 19,
+     "k": [
+      384.8,
+      522.9
+     ],
+     "c_raw": [
+      53.3,
+      68.3
+     ],
+     "c": [
+      53.3,
+      68.3
+     ],
+     "binding": false
+    },
+    {
+     "year": 20,
+     "k": [
+      406.4,
+      545.5
+     ],
+     "c_raw": [
+      57.3,
+      72.5
+     ],
+     "c": [
+      57.3,
+      71.1
+     ],
+     "binding": true
+    },
+    {
+     "year": 21,
+     "k": [
+      427.9,
+      568.1
+     ],
+     "c_raw": [
+      61.3,
+      76.7
+     ],
+     "c": [
+      58.8,
+      71.1
+     ],
+     "binding": true
+    },
+    {
+     "year": 22,
+     "k": [
+      449.5,
+      590.7
+     ],
+     "c_raw": [
+      65.2,
+      80.9
+     ],
+     "c": [
+      58.8,
+      71.1
+     ],
+     "binding": true
+    },
+    {
+     "year": 23,
+     "k": [
+      471.1,
+      613.4
+     ],
+     "c_raw": [
+      69.2,
+      85.1
+     ],
+     "c": [
+      58.8,
+      71.1
+     ],
+     "binding": true
+    },
+    {
+     "year": 24,
+     "k": [
+      492.7,
+      636.0
+     ],
+     "c_raw": [
+      73.2,
+      89.2
+     ],
+     "c": [
+      58.8,
+      71.1
+     ],
+     "binding": true
+    },
+    {
+     "year": 25,
+     "k": [
+      514.3,
+      658.6
+     ],
+     "c_raw": [
+      77.2,
+      93.4
+     ],
+     "c": [
+      58.8,
+      71.1
+     ],
+     "binding": true
+    }
+   ],
+   "c16": [
+    41.3,
+    55.8
+   ],
+   "c25": [
+    58.8,
+    71.1
+   ],
+   "total16": [
+    6.03,
+    8.15
+   ],
+   "cap": [
+    58.8,
+    71.1
+   ],
+   "start_year": 16,
+   "population": 146.03,
+   "overhead": [
+    2.9,
+    4.6
+   ],
+   "k16": [
+    320.0,
+    455.0
+   ],
+   "k25": [
+    514.3,
+    658.6
+   ]
+  },
+  "cohorts": {
+   "rows": [
+    {
+     "year": 1,
+     "pop": [
+      145.58,
+      145.88
+     ],
+     "electorate": [
+      112.0,
+      112.2
+     ],
+     "pensioners": [
+      43.4,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 5,
+     "pop": [
+      144.98,
+      145.88
+     ],
+     "electorate": [
+      111.5,
+      112.2
+     ],
+     "pensioners": [
+      43.2,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 10,
+     "pop": [
+      144.23,
+      145.88
+     ],
+     "electorate": [
+      110.9,
+      112.2
+     ],
+     "pensioners": [
+      43.0,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 15,
+     "pop": [
+      143.48,
+      145.88
+     ],
+     "electorate": [
+      110.3,
+      112.2
+     ],
+     "pensioners": [
+      42.7,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 20,
+     "pop": [
+      142.73,
+      145.88
+     ],
+     "electorate": [
+      109.8,
+      112.2
+     ],
+     "pensioners": [
+      42.5,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      183.4,
+      256.0
+     ]
+    },
+    {
+     "year": 25,
+     "pop": [
+      141.98,
+      145.88
+     ],
+     "electorate": [
+      109.2,
+      112.2
+     ],
+     "pensioners": [
+      42.3,
+      43.5
+     ],
+     "school": 13.2,
+     "family_div": [
+      188.2,
+      256.0
+     ]
+    }
+   ],
+   "net": [
+    -0.15,
+    0.0
+   ],
+   "start_emigration": [
+    0.15,
+    0.3
+   ],
+   "deaths": 1.6,
+   "births": 1.2,
+   "natural_decrease": 0.4,
+   "family_size": [
+    3.2,
+    3.6
+   ],
+   "family_div16": [
+    132.2,
+    200.9
+   ],
+   "family_div25": [
+    188.2,
+    256.0
+   ]
+  },
+  "invest": {
+   "allocation": [
+    [
+     "Облигации",
+     45,
+     55
+    ],
+    [
+     "Акции",
+     20,
+     30
+    ],
+    [
+     "Инфраструктура",
+     10,
+     20
+    ],
+    [
+     "Кэш",
+     0,
+     5
+    ]
+   ],
+   "returns": [
+    1,
+    2,
+    3
+   ],
+   "term_by_r": [
+    {
+     "rate": 1,
+     "scale": 0.77,
+     "terminal": [
+      474.9,
+      670.1
+     ]
+    },
+    {
+     "rate": 2,
+     "scale": 0.88,
+     "terminal": [
+      538.5,
+      759.9
+     ]
+    },
+    {
+     "rate": 3,
+     "scale": 1.0,
+     "terminal": [
+      613.0,
+      865.0
+     ]
+    }
+   ],
+   "seq_drawdown": 0.2,
+   "seq_years": [
+    16,
+    17,
+    18
+   ],
+   "seq_c16": [
+    29.5,
+    39.0
+   ],
+   "seq_drop_pct": [
+    28.7,
+    30.2
+   ],
+   "joint_rent_decline": 0.33,
+   "joint_internal_shock": 0.3,
+   "joint_c16": [
+    17.6,
+    22.1
+   ],
+   "joint_terminal": [
+    367.8,
+    519.0
+   ],
+   "internal_floor": 0.33,
+   "jur_cap": 0.15,
+   "min_foreign_jur": 5,
+   "custodian": "независимый кастодиан, сегрегация активов, двойная юрисдикция, ежегодный внешний аудит, инвестмандат с лимитами; внутренние активы ≥ 1/3 портфеля, но не более 15% на одну иностранную юрисдикцию",
+   "internal_floor_pct": 33.3,
+   "foreign_share_pct": 66.7,
+   "jur_cap_pct": 15.0,
+   "allocation_center": [
+    50,
+    25,
+    20,
+    5
+   ]
+  },
+  "lock": {
+   "threshold_rent": 35,
+   "sunset_years": 3,
+   "endowment": [
+    13.7,
+    19.3
+   ],
+   "endowment_pc": [
+    93.7,
+    132.2
+   ],
+   "participation": 0.4,
+   "majority": 0.5,
+   "core_quorum_mln": 28.1,
+   "quorum_share": 25,
+   "quorum_formula": "0.25*112.3",
+   "quorum_relation": "выровнен с конституционным кворумом ядра (25% = 28,1 млн); участие в референдуме замка ≥ 40% — строже конституционного; прежние 33% = 37,1 млн — историч."
+  },
+  "tranche": {
+   "per_capita": [
+    10,
+    15
+   ],
+   "total": [
+    1.46,
+    2.19
+   ],
+   "share": [
+    29.2,
+    73.0
+   ],
+   "fixed_share": 0.5,
+   "years": 25,
+   "pv": [
+    25.4,
+    38.1
+   ],
+   "cumulative": [
+    36.5,
+    54.8
+   ],
+   "savings": [
+    3,
+    5
+   ]
+  },
+  "branch": {
+   "fund_net": [
+    330.4,
+    485.5
+   ],
+   "debt": [
+    408.9,
+    435.5
+   ],
+   "net_pc": [
+    -719.7,
+    524.5
+   ],
+   "redemption_years": [
+    16,
+    25
+   ],
+   "tranches": 10,
+   "red_annual": [
+    33.0,
+    48.5
+   ],
+   "red_pc": [
+    226.3,
+    332.5
+   ],
+   "in_kind": [
+    3,
+    5
+   ],
+   "in_kind_pc": [
+    20.5,
+    34.2
+   ],
+   "zero_years": 25,
+   "foregone_pc": [
+    1470.0,
+    1777.5
+   ],
+   "foregone_pv": [
+    1023.9,
+    1238.1
+   ],
+   "foregone_total": [
+    214.7,
+    259.6
+   ]
+  },
+  "waterfall": {
+   "rent_share": 0.1,
+   "replenish": [
+    3.5,
+    5.0
+   ],
+   "roles": [
+    {
+     "name": "Перекрёстный худший (C)",
+     "target": 5.6
+    },
+    {
+     "name": "Буфер триггера 1,2× блока 1",
+     "target_low": 24.0,
+     "target_high": 36.0
+    },
+    {
+     "name": "Операционный буфер лестницы (C)",
+     "target_low": 2.9,
+     "target_high": 4.6
+    }
+   ],
+   "total": [
+    32.5,
+    46.2
+   ],
+   "years": [
+    6.5,
+    13.2
+   ],
+   "rent": [
+    35,
+    50
+   ]
+  },
+  "compute": {
+   "dc_revenue": [
+    60,
+    100
+   ],
+   "rate_pct": [
+    0.5,
+    1.0
+   ],
+   "levy": [
+    0.3,
+    1.0
+   ],
+   "children_cost": [
+    0.36,
+    0.6
+   ],
+   "coverage": [
+    0.5,
+    2.78
+   ],
+   "gap_max": 0.3,
+   "energy_share": 0.6,
+   "land_share": 0.4,
+   "energy_levy": [
+    0.18,
+    0.6
+   ],
+   "land_levy": [
+    0.12,
+    0.4
+   ],
+   "quantum_share_pct": [
+    0.5,
+    1.0
+   ],
+   "sunset_year": 8,
+   "budget_line_from_year": 1,
+   "budget_line": [
+    0.3,
+    1.0
+   ]
+  }
+ },
+ "risk2": {
+  "risks": [
+   {
+    "id": "R-01",
+    "title": "Захват реформ бюрократией",
+    "zone": "critical",
+    "source": "ЕИС закупок, реестр конкурсов",
+    "method": "доля конкурсов с одним финалистом, скользящее 2 кв.",
+    "threshold": ">30% 2 кв.",
+    "measurer": "Антикоррупционная служба (независимый аудит)",
+    "owner_now": "Антикоррупционная служба",
+    "owner_created": "ассамблея — фаза II (год 3)",
+    "owner_interim": "Антикоррупционная служба"
+   },
+   {
+    "id": "R-02",
+    "title": "Популистский откат",
+    "zone": "critical",
+    "source": "парламентские голосования, референдумные инициативы, петиции",
+    "method": "доля голосов/подписей за отмену, 2 кв.",
+    "threshold": ">35% 2 кв.",
+    "measurer": "Служба объяснения + ЦИК",
+    "owner_now": "Служба объяснения + парламент",
+    "owner_created": "—",
+    "owner_interim": "Служба объяснения + парламент"
+   },
+   {
+    "id": "R-03",
+    "title": "Экономическая забастовка олигархов",
+    "zone": "critical",
+    "source": "платёжная инфраструктура, реестр системообразующих",
+    "method": "синхронные остановки платежей ≥3 групп",
+    "threshold": "≥3 групп, 24 ч",
+    "measurer": "Антимонопольная служба",
+    "owner_now": "Антимонопольная служба",
+    "owner_created": "—",
+    "owner_interim": "Антимонопольная служба"
+   },
+   {
+    "id": "R-04",
+    "title": "Хаос Дня Ноль",
+    "zone": "critical",
+    "source": "реестр объектов первого ряда, журнал непрерывности",
+    "method": "число объектов вне непрерывности, часы",
+    "threshold": "≥2 объекта 72 ч",
+    "measurer": "Переходный совет безопасности",
+    "owner_now": "ПСБ (создан Д0)",
+    "owner_created": "Д0",
+    "owner_interim": "ПСБ (учреждается указом Д0)"
+   },
+   {
+    "id": "R-05",
+    "title": "Мятеж силового аппарата",
+    "zone": "critical",
+    "source": "журналы ведомств, открытые сообщения",
+    "method": "синхронные сбои ≥3 ведомств; внеправовые акции",
+    "threshold": "≥3 ведомства",
+    "measurer": "ПСБ + гарант",
+    "owner_now": "ПСБ + гарант",
+    "owner_created": "гарант-мандат — Д0",
+    "owner_interim": "ПСБ"
+   },
+   {
+    "id": "R-06",
+    "title": "Крах легитимности амнистии",
+    "zone": "critical",
+    "source": "реестр трибунала, публикации",
+    "method": "доля договоров без вердикта; случаи",
+    "threshold": "≥3 случаев",
+    "measurer": "Трибунал квалификации",
+    "owner_now": "Трибунал квалификации",
+    "owner_created": "Д0–Д30",
+    "owner_interim": "временная коллегия Д0"
+   },
+   {
+    "id": "R-07",
+    "title": "Криминализация демобилизации (DDR)",
+    "zone": "high",
+    "source": "реестр вооружений, инциденты",
+    "method": "рост братств вне реестра; отказы, 2 кв.",
+    "threshold": "2 кв.",
+    "measurer": "Корпус реинтеграции",
+    "owner_now": "Корпус реинтеграции (создаётся)",
+    "owner_created": "Д0–Д30",
+    "owner_interim": "Минобороны + МВД"
+   },
+   {
+    "id": "R-08",
+    "title": "Антимигрантская мобилизация",
+    "zone": "high",
+    "source": "заявки на публичные мероприятия, верифицированные петиции, поисковый индекс, обращения",
+    "method": "композитный индекс мобилизации без опросов: заявки + петиции + поисковый индекс + обращения, z-score",
+    "threshold": "≥1,5σ 2 кв. И дефицит ёмкости",
+    "measurer": "комитет платформы (техзамер) + ЦИК",
+    "owner_now": "Служба объяснения + ЦИК",
+    "owner_created": "—",
+    "owner_interim": "Служба объяснения + ЦИК"
+   },
+   {
+    "id": "R-09",
+    "title": "Деградация мерзлоты",
+    "zone": "high",
+    "source": "статведомство, аварийность инфраструктуры, выбросы метана",
+    "method": "рост аварийности три года; метан выше траектории",
+    "threshold": "3 года",
+    "measurer": "Фонд адаптации + статведомство",
+    "owner_now": "Фонд адаптации + статведомство",
+    "owner_created": "—",
+    "owner_interim": "Фонд адаптации + статведомство"
+   },
+   {
+    "id": "R-10",
+    "title": "Утрата внешнего мандата гаранта",
+    "zone": "high",
+    "source": "публичные заявления гарантов, эскроу-отчёт",
+    "method": "отзыв соглашения; невыполнение предоплаты",
+    "threshold": "1 событие",
+    "measurer": "Министерство переходного периода",
+    "owner_now": "Министерство переходного периода",
+    "owner_created": "Д0",
+    "owner_interim": "МИД"
+   },
+   {
+    "id": "R-11",
+    "title": "Банковский набег Д0",
+    "zone": "critical",
+    "source": "ЦБ, платёжные системы",
+    "method": "снятие вкладов за 24 ч; курс вне коридора",
+    "threshold": "порог / два дня",
+    "measurer": "ЦБ переходного периода",
+    "owner_now": "ЦБ переходного периода",
+    "owner_created": "Д0",
+    "owner_interim": "ЦБ РФ"
+   },
+   {
+    "id": "R-12",
+    "title": "Муниципальный захват (девелоперская рента)",
+    "zone": "high",
+    "source": "муниципальные реестры, аукционы upzoning, proffers",
+    "method": "доля аукционов с одним участником, 2 кв.",
+    "threshold": ">30% 2 кв.",
+    "measurer": "Антимонопольная служба",
+    "owner_now": "Антимонопольная служба",
+    "owner_created": "—",
+    "owner_interim": "Антимонопольная служба"
+   },
+   {
+    "id": "R-13",
+    "title": "Ядерная непрерывность после Д0",
+    "zone": "critical",
+    "source": "журнал m-из-n, связь держателей",
+    "method": "нарушение порога; невыход на связь ≥2",
+    "threshold": "≥2 держателя",
+    "measurer": "Минобороны + АЯБ",
+    "owner_now": "Минобороны",
+    "owner_created": "АЯБ — Д0+30",
+    "owner_interim": "Минобороны + гарант"
+   },
+   {
+    "id": "R-14",
+    "title": "Межрегиональный вооружённый конфликт",
+    "zone": "high",
+    "source": "реестр вооружений, межрегиональные расчёты",
+    "method": "стягивание ≥2 регионов",
+    "threshold": "≥2 региона",
+    "measurer": "ПСБ + конституционная палата",
+    "owner_now": "ПСБ",
+    "owner_created": "конституционная палата — год 2",
+    "owner_interim": "ПСБ + федеральный арбитраж"
+   },
+   {
+    "id": "R-15",
+    "title": "Внешние info-ops / финансовое вмешательство",
+    "zone": "high",
+    "source": "соцграф, журналы CERT, открытые атрибуции",
+    "method": "≥3 юрисдикции; аномальные потоки",
+    "threshold": "≥3 юрисдикции",
+    "measurer": "Служба объяснения + CERT",
+    "owner_now": "Служба объяснения",
+    "owner_created": "CERT — год 1",
+    "owner_interim": "Служба объяснения"
+   },
+   {
+    "id": "R-16",
+    "title": "Политическое насилие против реформаторов",
+    "zone": "critical",
+    "source": "реестр СЗП, уголовная статистика",
+    "method": "покушения/убийства за год",
+    "threshold": "≥2",
+    "measurer": "СЗП",
+    "owner_now": "прокуратура/МВД",
+    "owner_created": "СЗП — Д30",
+    "owner_interim": "прокуратура/МВД"
+   }
+  ],
+  "matrix": [
+   {
+    "mask": 0,
+    "bits": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "count": 0,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 1,
+    "bits": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 2,
+    "bits": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 3,
+    "bits": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 4,
+    "bits": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 5,
+    "bits": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 6,
+    "bits": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 7,
+    "bits": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 8,
+    "bits": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 9,
+    "bits": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 10,
+    "bits": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 11,
+    "bits": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 12,
+    "bits": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 13,
+    "bits": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 14,
+    "bits": [
+     0,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 15,
+    "bits": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 16,
+    "bits": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 17,
+    "bits": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 18,
+    "bits": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 19,
+    "bits": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 20,
+    "bits": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 21,
+    "bits": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 22,
+    "bits": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 23,
+    "bits": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 24,
+    "bits": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 25,
+    "bits": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 26,
+    "bits": [
+     0,
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 27,
+    "bits": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 28,
+    "bits": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 29,
+    "bits": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 30,
+    "bits": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 31,
+    "bits": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "count": 5,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 32,
+    "bits": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "count": 1,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 33,
+    "bits": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 34,
+    "bits": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 35,
+    "bits": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 36,
+    "bits": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 37,
+    "bits": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 38,
+    "bits": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 39,
+    "bits": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 40,
+    "bits": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "count": 2,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 41,
+    "bits": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 42,
+    "bits": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 43,
+    "bits": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 44,
+    "bits": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 45,
+    "bits": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 46,
+    "bits": [
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 47,
+    "bits": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "count": 5,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 48,
+    "bits": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "count": 2,
+    "package": "D0 (аварийный)"
+   },
+   {
+    "mask": 49,
+    "bits": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 50,
+    "bits": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 51,
+    "bits": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 52,
+    "bits": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 53,
+    "bits": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 54,
+    "bits": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 55,
+    "bits": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "count": 5,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 56,
+    "bits": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "count": 3,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 57,
+    "bits": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 58,
+    "bits": [
+     0,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 59,
+    "bits": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "count": 5,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 60,
+    "bits": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "count": 4,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 61,
+    "bits": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "count": 5,
+    "package": "A (заморозка)"
+   },
+   {
+    "mask": 62,
+    "bits": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "count": 5,
+    "package": "B (условия)"
+   },
+   {
+    "mask": 63,
+    "bits": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "count": 6,
+    "package": "C (апсайд)"
+   }
+  ],
+  "preconditions": [
+   "власть консолидирована",
+   "внешний гарант",
+   "рента/соглашение",
+   "лояльность силовиков",
+   "медиа/инфо",
+   "фискальный ресурс"
+  ],
+  "packages": [
+   "C (апсайд)",
+   "B (условия)",
+   "A (заморозка)",
+   "D0 (аварийный)",
+   "R (реставрация)"
+  ],
+  "base_rates": [
+   {
+    "branch": "переговорный транзит",
+    "rate": 0.32,
+    "rank": 1
+   },
+   {
+    "branch": "распад/коллапс",
+    "rate": 0.24,
+    "rank": 2
+   },
+   {
+    "branch": "жёсткая реставрация",
+    "rate": 0.19,
+    "rank": 3
+   },
+   {
+    "branch": "затяжной гибрид",
+    "rate": 0.15,
+    "rank": 4
+   },
+   {
+    "branch": "внешняя опека",
+    "rate": 0.1,
+    "rank": 5
+   }
+  ],
+  "stretch": [
+   {
+    "missing": 0,
+    "years": 0,
+    "pct": 0.0
+   },
+   {
+    "missing": 1,
+    "years": 2,
+    "pct": 8.0
+   },
+   {
+    "missing": 2,
+    "years": 4,
+    "pct": 16.0
+   },
+   {
+    "missing": 3,
+    "years": 6,
+    "pct": 24.0
+   },
+   {
+    "missing": 4,
+    "years": 8,
+    "pct": 32.0
+   },
+   {
+    "missing": 5,
+    "years": 10,
+    "pct": 40.0
+   },
+   {
+    "missing": 6,
+    "years": 12,
+    "pct": 48.0
+   }
+  ],
+  "mobilization": {
+   "components": [
+    "заявки на публичные мероприятия",
+    "верифицированные петиции",
+    "поисковый индекс",
+    "обращения в органы"
+   ],
+   "sigma": 1.5,
+   "quarters": 2,
+   "polls_excluded": true,
+   "core_quorum_mln": 28.1,
+   "note": "опросы исключены как триггер; композитный индекс по открытым/административным данным, порог 1,5σ два квартала; ядро кворума 25% = 28,1 млн (33% = 37,1 млн — историч.)"
+  },
+  "owners": {
+   "created": [
+    {
+     "institution": "ПСБ",
+     "date": "Д0",
+     "interim": "учреждается указом Д0"
+    },
+    {
+     "institution": "Трибунал квалификации",
+     "date": "Д0–Д30",
+     "interim": "временная коллегия"
+    },
+    {
+     "institution": "СЗП",
+     "date": "Д30",
+     "interim": "прокуратура/МВД"
+    },
+    {
+     "institution": "АЯБ",
+     "date": "Д0+30",
+     "interim": "Минобороны + гарант"
+    },
+    {
+     "institution": "CERT",
+     "date": "год 1",
+     "interim": "Служба объяснения"
+    },
+    {
+     "institution": "конституционная палата",
+     "date": "год 2",
+     "interim": "ПСБ + федеральный арбитраж"
+    },
+    {
+     "institution": "ассамблея",
+     "date": "фаза II (год 3)",
+     "interim": "Антикоррупционная служба"
+    }
+   ]
+  },
+  "constitution": {
+   "norms": [
+    {
+     "n": 1,
+     "name": "открытые данные и реестры",
+     "article": "ст. 1 пакета"
+    },
+    {
+     "n": 2,
+     "name": "трасты и фонд",
+     "article": "ст. 2"
+    },
+    {
+     "n": 3,
+     "name": "трибунал и амнистия",
+     "article": "ст. 3"
+    },
+    {
+     "n": 4,
+     "name": "реестр активов и происхождения",
+     "article": "ст. 4"
+    },
+    {
+     "n": 5,
+     "name": "независимая юстиция",
+     "article": "ст. 5"
+    }
+   ],
+   "court": "конституционная палата с года 2; прямое действие; иск любого гражданина",
+   "note": "kill-criteria ядра — конституционные нормы с судебным принуждением, а не Декларация: декларация не связывает суверенный парламент"
+  },
+  "hard_restoration": {
+   "triggers": [
+    {
+     "name": "преследование кадров реформ",
+     "threshold_cases": [
+      30,
+      50
+     ]
+    },
+    {
+     "name": "демонтаж институтов ядра",
+     "threshold_institutions": 2
+    }
+   ],
+   "owner": "диаспорный контур + эскроу",
+   "table21_rows": [
+    "R-17",
+    "R-18"
+   ],
+   "note": "ветка «жёсткая реставрация»: триггер — ≥30–50 уголовных дел против кадров реформ или демонтаж ≥2 институтов ядра; владелец — диаспорный контур + эскроу; место — таблица 21 (R-17, R-18)"
+  },
+  "symmetry": {
+   "support_threshold": 0.3,
+   "quarters": 2,
+   "conditions": 2,
+   "note": "календарь пересматривается только при одновременном падении поддержки ниже 30% два квартала И утрате парламентского большинства; heckler veto снят: меньшинство не блокирует фазу"
+  },
+  "escrow": {
+   "cadres": [
+    2000,
+    5000
+   ],
+   "family": [
+    3.2,
+    3.6
+   ],
+   "monthly_usd": [
+    1000,
+    1500
+   ],
+   "months": 24,
+   "asylum_persons": [
+    10000,
+    25000
+   ],
+   "note": "эскроу удержания кадров: зарплата семьи 24 мес + убежищный трек по триггеру реставрации",
+   "cost_mln": [
+    153.6,
+    648.0
+   ]
+  }
+ },
+ "release": {
+  "build": "4.0-пр-ред.10",
+  "decision": {
+   "pages_max": 30,
+   "sections": [
+    "вердикты обеих веток",
+    "протокол Д0",
+    "реестр обещаний с одними ценами",
+    "kill-criteria"
+   ]
+  },
+  "gate": {
+   "identity_checks": true,
+   "signature": true,
+   "fatal_open_max": 0,
+   "working_status": "working",
+   "release_status": "release",
+   "note": "ворота без лазейки: несведённые тождества → сборка не выходит; 4.0-пр-ред.9: тождества сведены (validate.py exit 0 обеих тем), подпись ed25519 валидна, фатальных открытых 0 — статус release"
+  },
+  "failures": {
+   "standard": "тот же",
+   "note": "публикация провалов пилотов по тому же стандарту, что успехов"
+  },
+  "vintages": [
+   {
+    "build": "3.26",
+    "fingerprint": "3.26-4e1f-9c2b-77ad"
+   },
+   {
+    "build": "4.0-пр",
+    "fingerprint": "4.0-116c-0546-7065"
+   },
+   {
+    "build": "4.0-пр-ред.2",
+    "fingerprint": "4.0-720e-e48b-078a"
+   },
+   {
+    "build": "4.0-пр-ред.3",
+    "fingerprint": "4.0-fac2-11a4-afc1"
+   },
+   {
+    "build": "4.0-пр-ред.4",
+    "fingerprint": "4.0-4823-a53e-7c4d"
+   },
+   {
+    "build": "4.0-пр-ред.5",
+    "fingerprint": "4.0-219b-5b88-0b0d"
+   },
+   {
+    "build": "4.0-пр-ред.6",
+    "fingerprint": "4.0-03da-3836-57ed"
+   },
+   {
+    "build": "4.0-пр-ред.7",
+    "fingerprint": "4.0-1595-f755-4cbc"
+   },
+   {
+    "build": "4.0-пр-ред.8",
+    "fingerprint": "4.0-9d8a-96f9-f39e"
+   },
+   {
+    "build": "4.0-пр-ред.9",
+    "fingerprint": "4.0-74e8-9642-145f"
+   },
+   {
+    "build": "4.0-пр-ред.10",
+    "fingerprint": "PENDING"
+   }
+  ]
+ },
+ "meta": {
+  "build": "4.0-пр-ред.10",
+  "date": "28.12.2026",
+  "md_formula_new": "share * GDP_kf - target * GDP_reform",
+  "md_formula_old": "(share - target) * GDP_reform",
+  "decay_share": {
+   "0": [
+    6.02,
+    6.02
+   ],
+   "12": [
+    4.81,
+    5.29
+   ],
+   "17": [
+    4.31,
+    4.99
+   ],
+   "25": [
+    3.5,
+    4.5
+   ]
+  },
+  "pension_delta": [
+   -66.6,
+   -84.6
+  ],
+  "tranche_note": "нижний угол транша: (160.4 - 60.02 - 17.05 - 21.0 - 31.2)*7 = 217.91; 215.8 = (160.4 - 60.32 - 17.05 - 21.0 - 31.2)*7 — смешение углов (верх МД при нижнем T1) запрещено",
+  "pairing_note": "low-угол: T1_pre_lo - MD_lo; high-угол: T1_pre_hi - MD_hi; smeta IV = 248.9/364.0 + service - rc4 + pension_delta; coverage_IV = coverage_IV_base + pereformlenie_IV = 73.35–164.8 (печать 73,4)",
+  "peak_base": [
+   10.3,
+   11.9
+  ]
+ }
+}

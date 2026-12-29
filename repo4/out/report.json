@@ -1,0 +1,543 @@
+{
+ "ok": true,
+ "total": 107,
+ "failed": 0,
+ "theme": "dark",
+ "checks": [
+  {
+   "name": "amortization_sum",
+   "ok": true,
+   "detail": "360.4–384.2 vs [360.4, 384.2]"
+  },
+  {
+   "name": "split_parts",
+   "ok": true,
+   "detail": "[230, 250] + [130, 135] = [360, 385]"
+  },
+  {
+   "name": "peak_components",
+   "ok": true,
+   "detail": "[118.2, 222.6] + 637 + [35, 82] = [790.2, 941.6]"
+  },
+  {
+   "name": "e2_denominator",
+   "ok": true,
+   "detail": "20.11×146.03=2936.7; 18.34×146.03=2678.2 → [2.94, 2.68] vs [2.94, 2.68]"
+  },
+  {
+   "name": "md_old_regression",
+   "ok": true,
+   "detail": "[79.8, 88.1] / [86.8, 100.7]"
+  },
+  {
+   "name": "base_c_old_regression",
+   "ok": true,
+   "detail": "{\"sources_III\": [68.87, 88.86], \"sources_IV\": [78.1, 105.43], \"gaps_III\": [25.8, 24.7], \"gaps_IV\": [36.5, 45.3], \"cross_III\": 4.7, \"cross_IV\": 18.0}"
+  },
+  {
+   "name": "cascade_old_regression",
+   "ok": true,
+   "detail": "{\"T1_III\": [93.82, 188.42], \"T1_IV\": [193.55, 279.21], \"bridge_III\": [76.77, 149.42], \"belt_rev\": [55.77, 106.42], \"tranche\": [172.0, 274.55], \"service\": [18.16, 30.57], \"smeta_IV\": [194.61, 277.18], \"gap_IV\": [121.26, 112.38], \"gap_IV_abs_range\": [112.38, 121.26], \"debt_y25\": [1301.56, 1293.68], \"debt_y25_range\": [1293.68, 1301.56], \"anchor_upside\": [31.31, 39.54], \"peak_y15\": [16.44, 20.56], \"break_pp\": [6.3, 14.5], \"peak_break_pp\": [-8.6, -4.4], \"pension_delta\": [0.0, 0.0]}"
+  },
+  {
+   "name": "cascade_t1_identity",
+   "ok": true,
+   "detail": "old: [93.82, 188.42] vs [93.82,188.42]; new: [100.38, 201.91] vs [100.38,201.91]; decay: [130.78, 221.55] vs [130.78,221.55]"
+  },
+  {
+   "name": "cascade_new_order",
+   "ok": true,
+   "detail": "new: smeta [132.85, 203.09] vs [132.85,203.09], delta [-66.6, -84.6]; decay: smeta [155.32, 218.41] vs [155.33,218.41], delta [-66.6, -84.6]"
+  },
+  {
+   "name": "pension_price_consistency",
+   "ok": true,
+   "detail": "one_price 55.4 = formula 55.4; ceiling 77; delta [-66.6, -84.6]"
+  },
+  {
+   "name": "lvt_shares_sum",
+   "ok": true,
+   "detail": "‰: 1000/1000/1000; доли: 1.0000/1.0000/1.0000"
+  },
+  {
+   "name": "lvt_shift_total",
+   "ok": true,
+   "detail": "shift_total 39.0; load1 75%=1.2 100%=1.5"
+  },
+  {
+   "name": "branch_124b_full",
+   "ok": true,
+   "detail": "type полная пересборка (годовая рекурсия долга), 4.0-пр-ред.9; y1 [19.4, 21.4], y8 [44.3, 54.9], y15 [77.7, 103.9], y25 [134.9, 205.3]; peak {'year': 25, 'ratio': [134.9, 205.3], 'breach': [109.9, 180.3]}; recursion True"
+  },
+  {
+   "name": "branch_124b_breach",
+   "ok": true,
+   "detail": "y1 [-5.6, -3.6], y8 [19.3, 29.9], y15 [52.7, 78.9], y25 [109.9, 180.3]"
+  },
+  {
+   "name": "quorum_identity",
+   "ok": true,
+   "detail": "core_quorum 28.1 = 0.25×112.3 (28.07); lock 28.1/25%; mobilization 28.1"
+  },
+  {
+   "name": "decision_token_gate",
+   "ok": true,
+   "detail": "текстов decision: 95; неизвестных: 0 {}"
+  },
+  {
+   "name": "decision_product",
+   "ok": true,
+   "detail": "блоков decision: 17"
+  },
+  {
+   "name": "decision_quorum",
+   "ok": true,
+   "detail": "кворум ядра в «Документе решения»: 28,1 млн / 25% / 0,25×112,3 → 28,1=True; кворум=True; 25%=True"
+  },
+  {
+   "name": "footers_fingerprint",
+   "ok": true,
+   "detail": "отпечаток 4.0-2e68-191a-b858: в теле 2, footer1.xml: True; 4.0-74e8-9642-145f: 3"
+  },
+  {
+   "name": "fingerprint_12hex",
+   "ok": true,
+   "detail": "все отпечатки ровно 12 hex; bad=[]"
+  },
+  {
+   "name": "no_16hex",
+   "ok": true,
+   "detail": "16-hex отсутствует"
+  },
+  {
+   "name": "token_gate_1_80",
+   "ok": true,
+   "detail": "текстов: 1937; неизвестных токенов: 0 {}"
+  },
+  {
+   "name": "gates_token_gate",
+   "ok": true,
+   "detail": "текстов gates: 345; неизвестных: 0 {}"
+  },
+  {
+   "name": "module72_token_gate",
+   "ok": true,
+   "detail": "текстов module72: 222; неизвестных: 0 {}"
+  },
+  {
+   "name": "fund7_token_gate",
+   "ok": true,
+   "detail": "текстов fund7: 307; неизвестных: 0 {}"
+  },
+  {
+   "name": "risk2_token_gate",
+   "ok": true,
+   "detail": "текстов risk2: 501; неизвестных: 0 {}"
+  },
+  {
+   "name": "release_token_gate",
+   "ok": true,
+   "detail": "текстов release: 71; неизвестных: 0 {}"
+  },
+  {
+   "name": "review_token_gate",
+   "ok": true,
+   "detail": "текстов review: 172; неизвестных: 0 {}"
+  },
+  {
+   "name": "impl_token_gate",
+   "ok": true,
+   "detail": "текстов impl: 0; неизвестных: 0 {}"
+  },
+  {
+   "name": "body_registry_md_active",
+   "ok": true,
+   "detail": "старых якорных строк без пометки «историч./замещено» в абзаце: 0 []"
+  },
+  {
+   "name": "t11_thesis_historical",
+   "ok": true,
+   "detail": "абзацев Т11: 1; «замещено Г.4.3» в предложении с тезисом; флаг «открытая позиция 4.0» снят"
+  },
+  {
+   "name": "body_new_numbers",
+   "ok": true,
+   "detail": "отсутствуют: []"
+  },
+  {
+   "name": "appendix_matches_json",
+   "ok": true,
+   "detail": "блоков нет в doc: []"
+  },
+  {
+   "name": "module72_sections",
+   "ok": true,
+   "detail": "блоков module72 нет в doc: []"
+  },
+  {
+   "name": "tribunal_queue_103",
+   "ok": true,
+   "detail": "ceil(12500/121.7) = 103; registry=103"
+  },
+  {
+   "name": "no_public_switch_schedule",
+   "ok": true,
+   "detail": "активная фраза «по публичному расписанию» отсутствует"
+  },
+  {
+   "name": "guarantor_base_branch",
+   "ok": true,
+   "detail": "базовая ветка без гаранта; «план Б «без гаранта»» в активном тексте отсутствует"
+  },
+  {
+   "name": "no_zero_false_negative_claim",
+   "ok": true,
+   "detail": "утверждения «нулевые/нулевой для категорий высокого риска» отсутствуют"
+  },
+  {
+   "name": "pubkey_fp_document",
+   "ok": true,
+   "detail": "pubkey_fp e152dec0cf86addc в документе"
+  },
+  {
+   "name": "breach_y8_cell",
+   "ok": true,
+   "detail": "строка года 8 таблицы Г.1 содержит пробой +19,3…+29,9 п.п."
+  },
+  {
+   "name": "a6_from_yaml",
+   "ok": true,
+   "detail": "А.6 совпадает с out/a6.json; D-1.7/D-1.13/D-1.26/D-1.62 и D-4.0-реестр/D-4.0-бюджет124b в ЗАКРЫТЫ"
+  },
+  {
+   "name": "journal_4_0",
+   "ok": true,
+   "detail": "журнал содержит запись 4.0-пр-ред.10"
+  },
+  {
+   "name": "appendix_G",
+   "ok": true,
+   "detail": "Приложения Г, Д, Е, Ж, З, И присутствуют (4.0-пр-ред.10)"
+  },
+  {
+   "name": "status_4_0",
+   "ok": true,
+   "detail": "статус-блок 4.0-пр-ред.10"
+  },
+  {
+   "name": "release_no_not_release",
+   "ok": true,
+   "detail": "активных «НЕ РЕЛИЗ»: 0 []"
+  },
+  {
+   "name": "verification_boundary_body",
+   "ok": true,
+   "detail": "граница верификации: абзацев 5; литералов 1868"
+  },
+  {
+   "name": "status_not_bigger_than_summary",
+   "ok": true,
+   "detail": "статус-блок 1117 vs резюме А+Б 2741"
+  },
+  {
+   "name": "no_duplicate_blocks",
+   "ok": true,
+   "detail": "дублей >400 симв.: 0"
+  },
+  {
+   "name": "anchor2_consistent",
+   "ok": true,
+   "detail": "d2: nom y8 [19.01, 23.88] real [20.57, 25.46]; d4: nom y8 [16.27, 20.45] real [19.63, 23.83]"
+  },
+  {
+   "name": "stress_stage",
+   "ok": true,
+   "detail": "fx [28.04, 34.04], rate [5.69, 10.44], ladder [37.96, 69.62]"
+  },
+  {
+   "name": "mc_fan_chart",
+   "ok": true,
+   "detail": "fan y8 {'p10': 15.0, 'p50': 21.7, 'p90': 28.6}; P(breach) {'y8': 0.27, 'y15': 0.0, 'y25': 0.0}; peak {'p10': 13.3, 'p50': 14.9, 'p90': 16.4, 'p_breach': 0.0}"
+  },
+  {
+   "name": "fund_declining",
+   "ok": true,
+   "detail": "ratio 0.7437; terminal [455.9, 643.3] vs flat [613.0, 865.0]"
+  },
+  {
+   "name": "inherited_scenarios",
+   "ok": true,
+   "detail": "expected [28.0, 29.9]"
+  },
+  {
+   "name": "alm_block",
+   "ok": true,
+   "detail": "warrants [1.2, 1.99]; ext {'from': 25, 'to': 30, 'premium_pp': 0.4, 'trigger_pct': 22.0}"
+  },
+  {
+   "name": "elasticities",
+   "ok": true,
+   "detail": "weighted 0.26; div [46.8, 105.4]; tfp [0.07, 0.15]"
+  },
+  {
+   "name": "contingent",
+   "ok": true,
+   "detail": "reserve [25.7, 51.4]; total 23.1"
+  },
+  {
+   "name": "reparations_10y",
+   "ok": true,
+   "detail": "paid [79.6, 159.3], deficit [8.6, 17.1]"
+  },
+  {
+   "name": "tribunal_queue_consistency",
+   "ok": true,
+   "detail": "flow 750–1250 window [0.5, 0.9]; pool 6000–25000"
+  },
+  {
+   "name": "dealerting_flag",
+   "ok": true,
+   "detail": "разделение боеголовок/носителей — целевой флаг с технической верификацией"
+  },
+  {
+   "name": "fund7_gate",
+   "ok": true,
+   "detail": "pension cov [0.46, 0.96]; total cap [4033.3, 7433.3]; strict 27.78"
+  },
+  {
+   "name": "fund7_schedule",
+   "ok": true,
+   "detail": "c16 [41.3, 55.8], c25 [58.8, 71.1], rows 10"
+  },
+  {
+   "name": "fund7_cohorts",
+   "ok": true,
+   "detail": "pop25 [141.98, 145.88], net [-0.15, 0.0], family [3.2, 3.6]"
+  },
+  {
+   "name": "fund7_invest",
+   "ok": true,
+   "detail": "alloc [50, 25, 20, 5]; seq [29.5, 39.0]; joint [17.6, 22.1]; jur 5"
+  },
+  {
+   "name": "fund7_lock",
+   "ok": true,
+   "detail": "endow [13.7, 19.3]; threshold 35"
+  },
+  {
+   "name": "fund7_tranche",
+   "ok": true,
+   "detail": "total [1.46, 2.19]; share [29.2, 73.0]"
+  },
+  {
+   "name": "fund7_branch",
+   "ok": true,
+   "detail": "net_pc [-719.7, 524.5]; in_kind [3, 5]"
+  },
+  {
+   "name": "fund7_waterfall",
+   "ok": true,
+   "detail": "roles 3; total [32.5, 46.2]"
+  },
+  {
+   "name": "fund7_compute",
+   "ok": true,
+   "detail": "levy [0.3, 1.0]; coverage [0.5, 2.78]"
+  },
+  {
+   "name": "anchor2_verdict",
+   "ok": true,
+   "detail": "Д.1 квалифицирован: d=4% не пробит, d=2% S2 25,5% — пробой +0,5 п.п."
+  },
+  {
+   "name": "gates_sections",
+   "ok": true,
+   "detail": "блоков gates нет в doc: []"
+  },
+  {
+   "name": "fund7_sections",
+   "ok": true,
+   "detail": "блоков fund7 нет в doc: []"
+  },
+  {
+   "name": "risk2_gate",
+   "ok": true,
+   "detail": "risks 16, matrix 64, rates sum 1.0, stretch4 {'missing': 4, 'years': 8, 'pct': 32.0}"
+  },
+  {
+   "name": "risk2_sections",
+   "ok": true,
+   "detail": "Ж.1–Ж.7 присутствуют"
+  },
+  {
+   "name": "release_gate",
+   "ok": true,
+   "detail": "pages_max 30; gate {'identity_checks': True, 'signature': True, 'fatal_open_max': 0, 'working_status': 'working', 'release_status': 'release', 'note': 'ворота без лазейки: несведённые тождества → сборка не выходит; 4.0-пр-ред.9: тождества сведены (validate.py exit 0 обеих тем), подпись ed25519 валидна, фатальных открытых 0 — статус release'}; vintages 11"
+  },
+  {
+   "name": "release_sections",
+   "ok": true,
+   "detail": "З.1–З.4 присутствуют"
+  },
+  {
+   "name": "url_synced",
+   "ok": true,
+   "detail": "url=https://drive.google.com/file/d/1DUUHs0YpC6JpZI99hbn0mb manifest=https://drive.google.com/file/d/1DUUHs0YpC6JpZI99hbn0mb occurrences=4"
+  },
+  {
+   "name": "e5_e6_fixed",
+   "ok": true,
+   "detail": "Е.5 нетто согласовано (убыль 0,4); Е.6 — целевые веса"
+  },
+  {
+   "name": "review_sections",
+   "ok": true,
+   "detail": "блоков review нет: []"
+  },
+  {
+   "name": "toc_no_merged_words",
+   "ok": true,
+   "detail": "склейки слов в титуле/TOC отсутствуют; bad=0"
+  },
+  {
+   "name": "theme_black_bg",
+   "ok": true,
+   "detail": "background=0B0D10"
+  },
+  {
+   "name": "toc_blue",
+   "ok": true,
+   "detail": "голубых run: 218"
+  },
+  {
+   "name": "theme_consistency",
+   "ok": true,
+   "detail": "dark: light-цветов в теле 0, dark 17653"
+  },
+  {
+   "name": "font_arial_all_runs",
+   "ok": true,
+   "detail": "fonts=['Arial']"
+  },
+  {
+   "name": "min_font_size",
+   "ok": true,
+   "detail": "размеров < 19 half-pt: 0 []"
+  },
+  {
+   "name": "figures_dark",
+   "ok": true,
+   "detail": "средняя яркость {'image1.png': 29.5845, 'image7.png': 28.72326923076923}"
+  },
+  {
+   "name": "products_dark",
+   "ok": true,
+   "detail": "products=[True]"
+  },
+  {
+   "name": "products_print",
+   "ok": true,
+   "detail": "products_print=[True]"
+  },
+  {
+   "name": "decision_think_tank",
+   "ok": true,
+   "detail": "bg=FFFFFF; 4bc8dc=22; dark=False"
+  },
+  {
+   "name": "decision_single_version",
+   "ok": true,
+   "detail": "удалённые цветные версии: нет (ok)"
+  },
+  {
+   "name": "quorum_25",
+   "ok": true,
+   "detail": "quorum=28.1 share=25"
+  },
+  {
+   "name": "core_quorum_body_registry",
+   "ok": true,
+   "detail": "population.core_quorum=28.1 (0.25*112.3); тело: 28,1 млн — да, 37,1 — историч."
+  },
+  {
+   "name": "fund_lock_quorum",
+   "ok": true,
+   "detail": "fund7.lock.quorum=28.1 share=25; relation=выровнен с конституционным кворумом ядра (25% = 28,1 млн); у"
+  },
+  {
+   "name": "impl_sections",
+   "ok": true,
+   "detail": "impl=32; missing=[]"
+  },
+  {
+   "name": "products_min_font",
+   "ok": true,
+   "detail": "min half-pt=[19, 19]"
+  },
+  {
+   "name": "print_versions",
+   "ok": true,
+   "detail": "print=[True, True, True]"
+  },
+  {
+   "name": "table_contrast",
+   "ok": true,
+   "detail": "белый текст на светлой заливке в таблицах: 0 []"
+  },
+  {
+   "name": "figures_readable",
+   "ok": true,
+   "detail": "widths=[2200, 2200, 2200, 2200, 2200, 2200, 2200, 2200]"
+  },
+  {
+   "name": "body_fund_declining_marked",
+   "ok": true,
+   "detail": "плоских значений без пометки в предложении: 0 []"
+  },
+  {
+   "name": "body_token_gate",
+   "ok": true,
+   "detail": "токенов тела (без оглавления): 21171; неизвестных: 0 {}"
+  },
+  {
+   "name": "body_token_coverage_diag",
+   "ok": true,
+   "detail": "токенов тела: 21171; body_legacy: 1868 историч. литералов; гейт body_token_gate — active"
+  },
+  {
+   "name": "promises_registry",
+   "ok": true,
+   "detail": "реестр обещаний на месте"
+  },
+  {
+   "name": "risk_ids",
+   "ok": true,
+   "detail": "R-01…R-16"
+  },
+  {
+   "name": "manifest_matches",
+   "ok": true,
+   "detail": "ошибок: []; content_sha256=2e68191ab8587a1d…"
+  },
+  {
+   "name": "manifest_both_themes",
+   "ok": true,
+   "detail": "артефакты в manifest.files: документ dark/print, decision Think Tank, tech dark/print; нет: []"
+  },
+  {
+   "name": "manifest_no_privkey",
+   "ok": true,
+   "detail": "privkey.pem отсутствует в manifest.files"
+  },
+  {
+   "name": "pubkey_fp_registry",
+   "ok": true,
+   "detail": "registry pubkey_fp e152dec0cf86addc = manifest e152dec0cf86addc"
+  },
+  {
+   "name": "signature_ed25519",
+   "ok": true,
+   "detail": "подпись валидна; pubkey_fp e152dec0cf86addc"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "content_sha256": "2e68191ab8587a1d56c62104ae1d263e9cb46571757b0b74664a7f108b38d93b",
+ "fingerprint_4_0": "4.0-2e68-191a-b858",
+ "convention": "sha256(canonical_json(registry.yaml with fingerprint_4_0=PENDING) + LF + defects.yaml(LF) + LF + out/model.json(LF))",
+ "fingerprint_rule": "4.0-<h[0:4]>-<h[4:8]>-<h[8:12]> (12 hex = 48 bit)",
+ "inputs": [
+  "registry.yaml",
+  "defects.yaml",
+  "out/model.json"
+ ],
+ "note": "out/model.json должен быть перегенерирован model.py (LF) до запуска hash_content.py"
+}
